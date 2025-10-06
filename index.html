@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sherif Dahy - Back-End Developer</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">Sherif Dahy</div>
+                <nav class="nav-menu">
+                    <ul class="nav-links">
+                        <li><a href="#about" class="nav-link">About</a></li>
+                        <li><a href="#skills" class="nav-link">Skills</a></li>
+                        <li><a href="#projects" class="nav-link">Projects</a></li>
+                        <li><a href="#experience" class="nav-link">Experience</a></li>
+                        <li><a href="#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                    <button class="cv-download-btn" onclick="downloadCV()">
+                        <span>📄</span>
+                        Download CV
+                    </button>
+                    <button class="theme-toggle" onclick="toggleTheme()">
+                        <span id="theme-icon">🌙</span>
+                        <span id="theme-text">Dark</span>
+                    </button>
+                    <button class="mobile-menu-toggle">☰</button>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Sherif Dahy</h1>
+                <p class="subtitle">Full Stack Developer ( ASP.NET - Angular )</p>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span>📱</span>
+                        <span>+20 101 413 3874</span>
+                    </div>
+                    <div class="contact-item">
+                        <span>✉️</span>
+                        <span>shrifm2017@email.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <span>🐙</span>
+                        <a href="https://www.github.com/sherifdahy">GitHub</a>
+                    </div>
+                    <div class="contact-item">
+                        <span>💼</span>
+                        <a href="https://www.linkedin.com/in/sherifdahy/">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me -->
+    <section class="section" id="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <p>Passionate full stack developer specializing in ASP.NET API/MVC backend development and Angular
+                    frontend applications. I combine my expertise in telecommunications with modern web technologies to
+                    create robust, scalable, and user-friendly solutions. As a collaborative team player, I excel at
+                    building complete end-to-end applications from database design to responsive user interfaces. My
+                    goal is to deliver efficient, maintainable full stack systems that provide exceptional user
+                    experiences and drive business success.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Skills -->
+    <section class="section" id="skills">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-container">
+                <div class="skills-nav prev" onclick="changeSkillsSlide(-1)">‹</div>
+                <div class="skills-nav next" onclick="changeSkillsSlide(1)">›</div>
+
+                <div class="skills-slider" id="skillsSlider">
+                    <!-- Slide 1: Backend Core -->
+                    <div class="skills-slide">
+                        <div class="skill-item">
+                            <div class="skill-icon">⚡</div>
+                            <div class="skill-name">C#</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">🔌</div>
+                            <div class="skill-name">ASP.NET Web API</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">🎯</div>
+                            <div class="skill-name">ASP.NET MVC</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">🏗️</div>
+                            <div class="skill-name">ASP.NET Core</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">🌐</div>
+                            <div class="skill-name">RESTful APIs</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">🔐</div>
+                            <div class="skill-name">JWT Authentication</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">🔄</div>
+                            <div class="skill-name">Async/Await</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">📊</div>
+                            <div class="skill-name">Middleware</div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2: Frontend Angular -->
+                    <div class="skills-slide">
+                        <div class="skill-item">
+                            <div class="skill-icon">🅰️</div>
+                            <div class="skill-name">Angular</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">📦</div>
+                            <div class="skill-name">TypeScript</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">🔄</div>
+                            <div class="skill-name">RxJS</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">🎯</div>
+                            <div class="skill-name">Angular Services</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">🛣️</div>
+                            <div class="skill-name">Angular Router</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">📋</div>
+                            <div class="skill-name">Angular Forms</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">🔌</div>
+                            <div class="skill-name">HTTP Client</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">🎨</div>
+                            <div class="skill-name">Angular Material</div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3: Database & ORM -->
+                    <div class="skills-slide">
+                        <div class="skill-item">
+                            <div class="skill-icon">🗄️</div>
+                            <div class="skill-name">SQL Server</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">🔗</div>
+                            <div class="skill-name">Entity Framework</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">📊</div>
+                            <div class="skill-name">LINQ</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">📊</div>
+                            <div class="skill-name">T-SQL</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">🗃️</div>
+                            <div class="skill-name">Code First</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">🔄</div>
+                            <div class="skill-name">Database First</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">📈</div>
+                            <div class="skill-name">Stored Procedures</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">🍃</div>
+                            <div class="skill-name">MongoDB</div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 4: Architecture & Patterns -->
+                    <div class="skills-slide">
+                        <div class="skill-item">
+                            <div class="skill-icon">🏛️</div>
+                            <div class="skill-name">Clean Architecture</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">🎯</div>
+                            <div class="skill-name">SOLID Principles</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">📦</div>
+                            <div class="skill-name">Repository Pattern</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">🔄</div>
+                            <div class="skill-name">Unit of Work</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">💉</div>
+                            <div class="skill-name">Dependency Injection</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">📝</div>
+                            <div class="skill-name">AutoMapper</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">🧪</div>
+                            <div class="skill-name">Unit Testing</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">🔄</div>
+                            <div class="skill-name">Action Filters</div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 5: Frontend Technologies -->
+                    <div class="skills-slide">
+                        <div class="skill-item">
+                            <div class="skill-icon">🌐</div>
+                            <div class="skill-name">HTML5</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">🎨</div>
+                            <div class="skill-name">CSS3</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">⚡</div>
+                            <div class="skill-name">JavaScript</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">📱</div>
+                            <div class="skill-name">Bootstrap</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">📋</div>
+                            <div class="skill-name">jQuery</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">🔄</div>
+                            <div class="skill-name">AJAX</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">📱</div>
+                            <div class="skill-name">Responsive Design</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">🎯</div>
+                            <div class="skill-name">SPA Development</div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 6: Tools & DevOps -->
+                    <div class="skills-slide">
+                        <div class="skill-item">
+                            <div class="skill-icon">🔒</div>
+                            <div class="skill-name">OAuth 2.0</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">🔐</div>
+                            <div class="skill-name">Identity Framework</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">🐙</div>
+                            <div class="skill-name">Git & GitHub</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">🔧</div>
+                            <div class="skill-name">Visual Studio</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">📦</div>
+                            <div class="skill-name">Postman</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">🔍</div>
+                            <div class="skill-name">Swagger</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">☁️</div>
+                            <div class="skill-name">Azure</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">🌐</div>
+                            <div class="skill-name">IIS</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-indicators">
+                    <div class="skills-dot active" onclick="goToSkillsSlide(0)"></div>
+                    <div class="skills-dot" onclick="goToSkillsSlide(1)"></div>
+                    <div class="skills-dot" onclick="goToSkillsSlide(2)"></div>
+                    <div class="skills-dot" onclick="goToSkillsSlide(3)"></div>
+                    <div class="skills-dot" onclick="goToSkillsSlide(4)"></div>
+                    <div class="skills-dot" onclick="goToSkillsSlide(5)"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card" data-project="fashion">
+                    <div class="project-image">
+                        <div class="project-gallery" id="gallery-fashion">
+                            <div class="project-slide">
+                                <div class="project-icon">🛍️</div>
+                            </div>
+                            <div class="project-slide" style="background: linear-gradient(135deg, #e91e63, #9c27b0);">
+                                <div class="project-icon">👗</div>
+                            </div>
+                            <div class="project-slide" style="background: linear-gradient(135deg, #ff5722, #ff9800);">
+                                <div class="project-icon">🛒</div>
+                            </div>
+                            <div class="project-slide" style="background: linear-gradient(135deg, #4caf50, #8bc34a);">
+                                <div class="project-icon">💳</div>
+                            </div>
+                        </div>
+                        <div class="gallery-nav">
+                            <div class="gallery-dot active" onclick="showSlide('fashion', 0)"></div>
+                            <div class="gallery-dot" onclick="showSlide('fashion', 1)"></div>
+                            <div class="gallery-dot" onclick="showSlide('fashion', 2)"></div>
+                            <div class="gallery-dot" onclick="showSlide('fashion', 3)"></div>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link" target="_blank">
+                                    <span>🌐</span>
+                                    Live Demo
+                                </a>
+                                <a href="#" class="project-link github" target="_blank">
+                                    <span>🐙</span>
+                                    GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-header">
+                        <h3 class="project-title">Fashion E-Commerce Website</h3>
+                    </div>
+                    <div class="project-content">
+                        <p class="project-description">Full stack e-commerce platform with ASP.NET Web API backend and
+                            Angular frontend. Features user authentication, product catalog, shopping cart, and order
+                            management. Includes responsive design and real-time updates.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">ASP.NET API</span>
+                            <span class="tech-tag">Angular</span>
+                            <span class="tech-tag">TypeScript</span>
+                            <span class="tech-tag">SQL Server</span>
+                            <span class="tech-tag">Entity Framework</span>
+                            <span class="tech-tag">JWT</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-project="furniture">
+                    <div class="project-image">
+                        <div class="project-gallery" id="gallery-furniture">
+                            <div class="project-slide">
+                                <div class="project-icon">🪑</div>
+                            </div>
+                            <div class="project-slide" style="background: linear-gradient(135deg, #795548, #8d6e63);">
+                                <div class="project-icon">🛋️</div>
+                            </div>
+                            <div class="project-slide" style="background: linear-gradient(135deg, #607d8b, #90a4ae);">
+                                <div class="project-icon">🏠</div>
+                            </div>
+                            <div class="project-slide" style="background: linear-gradient(135deg, #ff6f00, #ffb74d);">
+                                <div class="project-icon">🎨</div>
+                            </div>
+                            <div class="project-slide" style="background: linear-gradient(135deg, #2e7d32, #66bb6a);">
+                                <div class="project-icon">🔐</div>
+                            </div>
+                        </div>
+                        <div class="gallery-nav">
+                            <div class="gallery-dot active" onclick="showSlide('furniture', 0)"></div>
+                            <div class="gallery-dot" onclick="showSlide('furniture', 1)"></div>
+                            <div class="gallery-dot" onclick="showSlide('furniture', 2)"></div>
+                            <div class="gallery-dot" onclick="showSlide('furniture', 3)"></div>
+                            <div class="gallery-dot" onclick="showSlide('furniture', 4)"></div>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link" target="_blank">
+                                    <span>🌐</span>
+                                    Live Demo
+                                </a>
+                                <a href="#" class="project-link github" target="_blank">
+                                    <span>🐙</span>
+                                    GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-header">
+                        <h3 class="project-title">Furniture & Interior Design Website</h3>
+                    </div>
+                    <div class="project-content">
+                        <p class="project-description">Full stack furniture showcase with ASP.NET MVC backend and
+                            Angular frontend. Features secure API endpoints, JWT authentication, interactive galleries,
+                            and admin panel for content management and customer inquiries.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">ASP.NET MVC</span>
+                            <span class="tech-tag">Angular</span>
+                            <span class="tech-tag">Web API</span>
+                            <span class="tech-tag">SQL Server</span>
+                            <span class="tech-tag">JWT</span>
+                            <span class="tech-tag">Bootstrap</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-project="pos">
+                    <div class="project-image">
+                        <div class="project-gallery" id="gallery-pos">
+                            <div class="project-slide">
+                                <div class="project-icon">💻</div>
+                            </div>
+                            <div class="project-slide" style="background: linear-gradient(135deg, #673ab7, #9c27b0);">
+                                <div class="project-icon">📊</div>
+                            </div>
+                            <div class="project-slide" style="background: linear-gradient(135deg, #009688, #4db6ac);">
+                                <div class="project-icon">🧾</div>
+                            </div>
+                            <div class="project-slide" style="background: linear-gradient(135deg, #f44336, #ef5350);">
+                                <div class="project-icon">📈</div>
+                            </div>
+                        </div>
+                        <div class="gallery-nav">
+                            <div class="gallery-dot active" onclick="showSlide('pos', 0)"></div>
+                            <div class="gallery-dot" onclick="showSlide('pos', 1)"></div>
+                            <div class="gallery-dot" onclick="showSlide('pos', 2)"></div>
+                            <div class="gallery-dot" onclick="showSlide('pos', 3)"></div>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link" target="_blank">
+                                    <span>🌐</span>
+                                    Live Demo
+                                </a>
+                                <a href="#" class="project-link github" target="_blank">
+                                    <span>🐙</span>
+                                    GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-header">
+                        <h3 class="project-title">POS Desktop Application</h3>
+                    </div>
+                    <div class="project-content">
+                        <p class="project-description">Point of Sale desktop application built with WPF for retail
+                            businesses. Features inventory management, sales tracking, receipt printing, and real-time
+                            reporting with API integration.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">C#</span>
+                            <span class="tech-tag">WPF</span>
+                            <span class="tech-tag">API</span>
+                            <span class="tech-tag">SQL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section" id="experience">
+        <div class="container">
+            <h2 class="section-title">Experience & Internships</h2>
+            <div class="experience-timeline">
+                <div class="experience-item">
+                    <div class="experience-header">
+                        <h3 class="experience-title">Full Stack Developer (ASP.NET + Angular)</h3>
+                        <span class="experience-badge">Internship</span>
+                    </div>
+                    <p class="experience-company">DEPI (Digital Egypt Pioneers Initiative)</p>
+                    <p class="experience-description">Built complete full stack applications using ASP.NET Web API/MVC
+                        backend with Angular frontend. Implemented secure authentication, database design with Entity
+                        Framework, and responsive user interfaces. Gained hands-on experience in modern web development
+                        practices and agile methodologies.</p>
+                </div>
+
+                <div class="experience-item">
+                    <div class="experience-header">
+                        <h3 class="experience-title">Angular Frontend Developer</h3>
+                        <span class="experience-badge">Training</span>
+                    </div>
+                    <p class="experience-company">ITI (Information Technology Institute)</p>
+                    <p class="experience-description">Specialized in Angular development with TypeScript, RxJS, and
+                        Angular Material. Built responsive SPAs, integrated with RESTful APIs, and implemented modern
+                        frontend architecture patterns. Developed multiple projects showcasing advanced Angular concepts
+                        and best practices.</p>
+                </div>
+
+                <div class="experience-item">
+                    <div class="experience-header">
+                        <h3 class="experience-title">CCNA Certification</h3>
+                        <span class="experience-badge">Certification</span>
+                    </div>
+                    <p class="experience-company">NTI (National Telecommunication Institute)</p>
+                    <p class="experience-description">Completed comprehensive networking training covering routing,
+                        switching, network security, and telecommunications infrastructure. Gained deep understanding of
+                        network protocols, configuration, and troubleshooting techniques essential for modern IT
+                        environments.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="education-container">
+                <div class="education-card">
+                    <span class="education-icon">🎓</span>
+                    <h3 class="education-degree">Communications & Computer Engineering</h3>
+                    <p class="education-school">Benha University</p>
+                    <div class="education-details">
+                        <p class="education-year">2021 – Present</p>
+                        <span class="education-status">Currently Enrolled</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Soft Skills -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Soft Skills</h2>
+            <div class="soft-skills-container">
+                <div class="soft-skills-nav prev" onclick="changeSoftSkillsSlide(-1)">‹</div>
+                <div class="soft-skills-nav next" onclick="changeSoftSkillsSlide(1)">›</div>
+
+                <div class="soft-skills-slider" id="softSkillsSlider">
+                    <!-- Slide 1: Core Skills -->
+                    <div class="soft-skills-slide">
+                        <div class="soft-skill-item">
+                            <div class="soft-skill-icon">💡</div>
+                            <div class="soft-skill-name">Creativity</div>
+                        </div>
+                        <div class="soft-skill-item">
+                            <div class="soft-skill-icon">🤝</div>
+                            <div class="soft-skill-name">Teamwork</div>
+                        </div>
+                        <div class="soft-skill-item">
+                            <div class="soft-skill-icon">✨</div>
+                            <div class="soft-skill-name">Honesty</div>
+                        </div>
+                        <div class="soft-skill-item">
+                            <div class="soft-skill-icon">🚀</div>
+                            <div class="soft-skill-name">Motivation</div>
+                        </div>
+                        <div class="soft-skill-item">
+                            <div class="soft-skill-icon">🧩</div>
+                            <div class="soft-skill-name">Problem Solving</div>
+                        </div>
+                        <div class="soft-skill-item">
+                            <div class="soft-skill-icon">🎯</div>
+                            <div class="soft-skill-name">Focus</div>
+                        </div>
+                        <div class="soft-skill-item">
+                            <div class="soft-skill-icon">⚡</div>
+                            <div class="soft-skill-name">Quick Learning</div>
+                        </div>
+                        <div class="soft-skill-item">
+                            <div class="soft-skill-icon">🔄</div>
+                            <div class="soft-skill-name">Adaptability</div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2: Communication & Leadership -->
+                    <div class="soft-skills-slide">
+                        <div class="soft-skill-item">
+                            <div class="soft-skill-icon">💬</div>
+                            <div class="soft-skill-name">Communication</div>
+                        </div>
+                        <div class="soft-skill-item">
+                            <div class="soft-skill-icon">👑</div>
+                            <div class="soft-skill-name">Leadership</div>
+                        </div>
+                        <div class="soft-skill-item">
+                            <div class="soft-skill-icon">🎤</div>
+                            <div class="soft-skill-name">Presentation</div>
+                        </div>
+                        <div class="soft-skill-item">
+                            <div class="soft-skill-icon">🤔</div>
+                            <div class="soft-skill-name">Critical Thinking</div>
+                        </div>
+                        <div class="soft-skill-item">
+                            <div class="soft-skill-icon">⏰</div>
+                            <div class="soft-skill-name">Time Management</div>
+                        </div>
+                        <div class="soft-skill-item">
+                            <div class="soft-skill-icon">📋</div>
+                            <div class="soft-skill-name">Organization</div>
+                        </div>
+                        <div class="soft-skill-item">
+                            <div class="soft-skill-icon">🎨</div>
+                            <div class="soft-skill-name">Innovation</div>
+                        </div>
+                        <div class="soft-skill-item">
+                            <div class="soft-skill-icon">🌟</div>
+                            <div class="soft-skill-name">Excellence</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="soft-skills-indicators">
+                    <div class="soft-skills-dot active" onclick="goToSoftSkillsSlide(0)"></div>
+                    <div class="soft-skills-dot" onclick="goToSoftSkillsSlide(1)"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#about">About Me</a></li>
+                        <li><a href="#skills">Technical Skills</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#experience">Experience</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul class="footer-links">
+                        <li>📱 +20 123 456 7890</li>
+                        <li>✉️ sherif.dahy@email.com</li>
+                        <li>📍 Cairo, Egypt</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Connect With Me</h3>
+                    <ul class="footer-links">
+                        <li><a href="#" target="_blank">🐙 GitHub</a></li>
+                        <li><a href="#" target="_blank">💼 LinkedIn</a></li>
+                        <li><a href="#" target="_blank">🌐 Portfolio</a></li>
+                        <li><button onclick="downloadCV()"
+                                style="background: none; border: none; color: var(--text-secondary); cursor: pointer; padding: 0; text-align: left;">📄
+                                Download CV</button></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Sherif Dahy. All rights reserved. Built with passion for clean code and great design.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./assets/js/main.js"></script>
+</body>
+
+</html>
